@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f7ee"/>
+      <stop offset="1" stop-color="#fbf4e6"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6d3b1"/>
+      <stop offset="1" stop-color="#cbb086"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eed27f"/>
+      <stop offset=".55" stop-color="#cfa63f"/>
+      <stop offset="1" stop-color="#a9832a"/>
+    </linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7aa98c"/>
+      <stop offset="1" stop-color="#4f8368"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="540" rx="34" fill="url(#bg)"/>
+  <ellipse cx="450" cy="494" rx="300" ry="32" fill="#b7cbb4" opacity=".32"/>
+
+  <!-- 礼物盒盒身 -->
+  <rect x="336" y="246" width="268" height="202" rx="13" fill="url(#box)"/>
+  <rect x="336" y="246" width="268" height="202" rx="13" fill="none" stroke="#b3936a" stroke-width="6"/>
+  <rect x="452" y="246" width="34" height="202" fill="#d97a52"/>
+  <!-- 盒盖 -->
+  <rect x="318" y="192" width="304" height="68" rx="15" fill="#eeddc0"/>
+  <rect x="318" y="192" width="304" height="68" rx="15" fill="none" stroke="#c4a97e" stroke-width="6"/>
+  <rect x="452" y="192" width="34" height="68" fill="#e08a63"/>
+  <!-- 蝴蝶结 -->
+  <ellipse cx="422" cy="172" rx="48" ry="26" transform="rotate(-20 422 172)" fill="#d97a52"/>
+  <ellipse cx="516" cy="172" rx="48" ry="26" transform="rotate(20 516 172)" fill="#e08a63"/>
+  <ellipse cx="469" cy="179" rx="24" ry="19" fill="#c9603f"/>
+  <ellipse cx="469" cy="177" rx="11" ry="8" fill="#e69a75"/>
+
+  <!-- 左侧手账本 -->
+  <g transform="rotate(-9 201 403)">
+    <rect x="126" y="318" width="150" height="170" rx="11" fill="#e9e2d2"/>
+    <rect x="126" y="318" width="150" height="170" rx="11" fill="none" stroke="#cfc3ab" stroke-width="5"/>
+    <rect x="126" y="318" width="24" height="170" rx="11" fill="url(#book)"/>
+    <rect x="164" y="352" width="88" height="11" rx="5.5" fill="#8cb59c" opacity=".85"/>
+    <rect x="164" y="377" width="64" height="8" rx="4" fill="#c8bda4"/>
+    <rect x="164" y="395" width="78" height="8" rx="4" fill="#c8bda4"/>
+    <rect x="164" y="413" width="56" height="8" rx="4" fill="#c8bda4"/>
+    <circle cx="245" cy="452" r="15" fill="#d97a52" opacity=".85"/>
+  </g>
+
+  <!-- 右侧黄铜书签 -->
+  <g transform="rotate(11 693 350)">
+    <rect x="674" y="214" width="38" height="180" rx="19" fill="url(#brass)"/>
+    <rect x="674" y="214" width="38" height="180" rx="19" fill="none" stroke="#96711f" stroke-width="4"/>
+    <circle cx="693" cy="250" r="8" fill="#f8f2df"/>
+    <circle cx="693" cy="250" r="8" fill="none" stroke="#8a6520" stroke-width="4"/>
+    <path d="M682 302 q9 -14 18 0 q9 -14 18 0" fill="none" stroke="#8a6520" stroke-width="5" stroke-linecap="round"/>
+    <path d="M682 334 q9 -14 18 0 q9 -14 18 0" fill="none" stroke="#8a6520" stroke-width="5" stroke-linecap="round"/>
+    <!-- 流苏 -->
+    <path d="M693 394 L693 424" stroke="#c9603f" stroke-width="6" stroke-linecap="round"/>
+    <path d="M679 424 L707 424" stroke="#c9603f" stroke-width="6" stroke-linecap="round"/>
+    <path d="M683 424 L681 452" stroke="#d97a52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M688 424 L688 457" stroke="#d97a52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M693 424 L695 459" stroke="#d97a52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M698 424 L700 457" stroke="#d97a52" stroke-width="4" stroke-linecap="round"/>
+    <path d="M703 424 L705 452" stroke="#d97a52" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 前景小卡片 -->
+  <g transform="rotate(-5 600 408)">
+    <rect x="536" y="368" width="128" height="80" rx="9" fill="#fffdf6"/>
+    <rect x="536" y="368" width="128" height="80" rx="9" fill="none" stroke="#e0d6c0" stroke-width="5"/>
+    <rect x="554" y="388" width="64" height="8" rx="4" fill="#b9c9b3"/>
+    <rect x="554" y="405" width="86" height="7" rx="3.5" fill="#d8d1bd"/>
+    <rect x="554" y="419" width="74" height="7" rx="3.5" fill="#d8d1bd"/>
+  </g>
+</svg>
